@@ -1,5 +1,3 @@
-<img src="https://microrti.org/microrti.svg" alt="MicroRTI logo" width="72" height="72">
-
 # MicroRTI
 
 MicroRTI is an open-source implementation of HLA 4 (IEEE 1516-2025 series) for distributed simulation.
