@@ -20,7 +20,7 @@ federation through the RPR FOM 2.0, both ways, without changing them.
 | --- | --- | --- |
 | RTI server, Rust client, and operator CLI | [microrti](https://github.com/microrti/microrti) | [GitHub Releases](https://github.com/microrti/microrti/releases), [crates.io](https://crates.io/crates/microrti) |
 | Python client | [microrti-python](https://github.com/microrti/microrti-python) | [PyPI](https://pypi.org/project/microrti/) |
-| DIS gateway (DIS 6 and 7, RPR FOM 2.0) | [microrti-dis-gateway](https://github.com/microrti/microrti-dis-gateway) | [crates.io](https://crates.io/crates/microrti-dis-gateway), [guide](https://microrti.org/docs/gateways/dis/) |
+| DIS gateway (DIS 6 and 7, RPR FOM 2.0) | [microrti-dis-gateway](https://github.com/microrti/microrti-dis-gateway) | [GitHub Releases](https://github.com/microrti/microrti-dis-gateway/releases), [crates.io](https://crates.io/crates/microrti-dis-gateway), [guide](https://microrti.org/docs/gateways/dis/) |
 | Java federates (HLA 4 and HLA Evolved) | [Pitch FedProClient for Java](https://github.com/Pitch-Technologies/FedProClient/tree/v2.1.1/java) | [HLA 4 setup](https://microrti.org/docs/clients/java/), [HLA Evolved example](https://github.com/Pitch-Technologies/FedProClient/tree/v2.1.1/java/sample_evolved) |
 | C++ federates (HLA 4 and HLA Evolved, over TCP) | [Pitch FedProClient for C++](https://github.com/Pitch-Technologies/FedProClient/tree/v2.1.1/cpp) | [HLA 4 setup](https://microrti.org/docs/clients/cpp/), [HLA Evolved example](https://github.com/Pitch-Technologies/FedProClient/tree/v2.1.1/cpp/sample_evolved) |
 | Website and documentation | [microrti.org](https://github.com/microrti/microrti.org) | [microrti.org](https://microrti.org/) |
